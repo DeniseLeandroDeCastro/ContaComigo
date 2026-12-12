@@ -1,6 +1,7 @@
 package br.com.denisecastro.contacomigo.ui.components.buttons
 
 import android.content.res.Configuration
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -32,7 +33,10 @@ internal fun BaseButton(
     modifier: Modifier = Modifier,
     enabled: Boolean = true,
     isLoading: Boolean = false,
-    leadingIcon: (@Composable () -> Unit)? = null
+    leadingIcon: (@Composable () -> Unit)? = null,
+    border: BorderStroke? = null,
+    disabledContainerColor: Color =
+        MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f)
 ) {
     val loadingDescription = stringResource(R.string.loading)
 
@@ -47,13 +51,14 @@ internal fun BaseButton(
             },
         enabled = enabled && !isLoading,
         shape = MaterialTheme.shapes.medium,
+        border = border,
         colors = ButtonDefaults.buttonColors(
             containerColor = containerColor,
             contentColor = contentColor,
             disabledContainerColor = if (isLoading) {
                 containerColor
             } else {
-                MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f)
+                disabledContainerColor
             },
             disabledContentColor = if (isLoading) {
                 contentColor

@@ -7,4 +7,7 @@
 
     <!-- SecondaryButton -->
     <string name="action_view_details">Ver detalhes</string>
+
+    <!-- OutlinedButton -->
+    <string name="action_back">Voltar</string>
 </resources>
