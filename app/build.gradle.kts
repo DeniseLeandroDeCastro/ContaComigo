@@ -6,7 +6,7 @@ plugins {
 android {
     namespace = "br.com.denisecastro.contacomigo"
     compileSdk {
-        version = release(36) {
+        version = release(37) {
             minorApiLevel = 1
         }
     }
