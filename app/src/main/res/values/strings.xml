@@ -4,4 +4,7 @@
     <!-- PrimaryButton -->
     <string name="action_continue">Continuar</string>
     <string name="loading">Carregando</string>
+
+    <!-- SecondaryButton -->
+    <string name="action_view_details">Ver detalhes</string>
 </resources>
