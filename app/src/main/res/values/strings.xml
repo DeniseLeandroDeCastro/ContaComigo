@@ -10,4 +10,16 @@
 
     <!-- OutlinedButton -->
     <string name="action_back">Voltar</string>
+
+    <!-- StandardTextField -->
+    <string name="field_full_name">Nome completo</string>
+    <string name="placeholder_full_name">Digite seu nome</string>
+    <string name="preview_full_name">Maria Silva</string>
+    <string name="field_email">E-mail</string>
+    <string name="placeholder_email">Digite seu e-mail</string>
+    <string name="error_invalid_email">Informe um e-mail válido.</string>
+    <string name="supporting_email">Utilize seu e-mail de acesso.</string>
+    <string name="preview_invalid_email">email@</string>
+    <string name="preview_email">contato@email.com</string>
+    <string name="supporting_read_only">Campo somente leitura.</string>
 </resources>
